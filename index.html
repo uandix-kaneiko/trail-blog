@@ -128,12 +128,14 @@ footer strong{font-family:"Noto Serif KR",serif;font-weight:500;color:var(--ink)
 .feat .side{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:88px minmax(0,1fr);gap:16px}.row .num{display:none}.top nav{margin:0 -14px;width:calc(100% + 28px);padding-bottom:4px}.gal figure{flex-basis:92%}.art{font-size:17px}.next{grid-template-columns:minmax(0,1fr)}.next a:last-child{text-align:left}.months{height:180px}}
 @media(prefers-reduced-motion:reduce){.read span,.item .ph{transition:none}.fade{animation:none!important}}
 .fade{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:none}}
+.top nav a.home{color:var(--ink);border-right:1px solid var(--rule);margin-right:6px}
+footer .homelink{color:var(--ink);border-bottom:1px solid var(--mute)}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="mark" href="#" id="home"><i></i>능선 위의 계절</a>
-  <nav aria-label="주 메뉴"><a href="#journal" data-f="all">기록</a><a href="#journal" data-f="등산">등산</a><a href="#journal" data-f="트레킹">트레킹</a><a href="#year">발자취</a><a href="#about">소개</a></nav>
+  <nav aria-label="주 메뉴"><a href="https://uandix-kaneiko.github.io/" class="home">← 홈</a><a href="#journal" data-f="all">기록</a><a href="#journal" data-f="등산">등산</a><a href="#journal" data-f="트레킹">트레킹</a><a href="#year">발자취</a><a href="#about">소개</a></nav>
 </div></header>
 
 <main>
@@ -175,7 +177,7 @@ footer strong{font-family:"Noto Serif KR",serif;font-weight:500;color:var(--ink)
 
 <footer id="about" class="band"><div class="wrap">
   <div><strong>능선 위의 계절</strong>주말마다 산과 둘레길을 걸으며 사진과 글을 남깁니다.</div>
-  <div>© 2026 · GitHub Pages</div>
+  <div><a class="homelink" href="https://uandix-kaneiko.github.io/">걷고, 머물고, 쓰다 · 홈으로</a></div><div>© 2026 · GitHub Pages</div>
 </div></footer>
 
 <script>
